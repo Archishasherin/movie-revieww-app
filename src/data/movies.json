@@ -1,0 +1,52 @@
+[
+  {
+    "id": 1,
+    "title": "The Hidden Star",
+    "year": 2021,
+    "genre": "Drama",
+    "poster": "https://via.placeholder.com/250x360.png?text=Hidden+Star",
+    "description": "A moving drama about discovering yourself.",
+    "cast": [
+      "Asha Kumar",
+      "Ravi Menon"
+    ],
+    "ratings": [
+      4,
+      5,
+      3
+    ]
+  },
+  {
+    "id": 2,
+    "title": "Space Joy",
+    "year": 2019,
+    "genre": "Sci-Fi",
+    "poster": "https://via.placeholder.com/250x360.png?text=Space+Joy",
+    "description": "A sci-fi adventure with humor and heart.",
+    "cast": [
+      "Leena Roy",
+      "Samir Bhat"
+    ],
+    "ratings": [
+      5,
+      4
+    ]
+  },
+  {
+    "id": 3,
+    "title": "Laugh Lane",
+    "year": 2022,
+    "genre": "Comedy",
+    "poster": "https://via.placeholder.com/250x360.png?text=Laugh+Lane",
+    "description": "A comedy about friends and mischief.",
+    "cast": [
+      "Maya Singh",
+      "Raj Patel"
+    ],
+    "ratings": [
+      3,
+      3,
+      4
+    ]
+  }
+]
